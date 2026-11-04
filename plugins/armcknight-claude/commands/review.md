@@ -7,6 +7,6 @@ argument-hint: "[base-branch]"
 - Look around for any auxiliary sources that should be updated:
   - tests
   - readmes
-  - if it's a user-facing change, add an entry to the appropriate changelog
+  - if it's a user-facing change, add an entry to the appropriate changelog. it should be a single line/sentence; leave the lengthy explanations for PRs and the README.
 - Check for any codepaths that were orphaned as part of the changes that should result in dead code cleanup. Use XcodeBuildMCP, xcode-index-mcp and the swiftlens mcp
 - Check for obvious issues with the sentry mcp.
