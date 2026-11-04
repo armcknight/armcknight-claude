@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Don't try to run Sentry MCP before committing or opening a PR.
+
+### Fixed
+
+- Keep CHANGELOG entries short.
+
 ## [1.0.0] 2026-10-12
 
 ### Changed
