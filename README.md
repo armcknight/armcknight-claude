@@ -30,6 +30,7 @@ An issue-to-merge workflow. Each command is one step of the loop this repository
 | `/armcknight-claude:merge` | Squash-merge a branch into `main` with a generated conventional-commit message, review the result, update the issue, and refresh affected READMEs. |
 | `/armcknight-claude:finish` | Close out a work stream: tear down the worktree, mark the Linear issue Done, and run `/armcknight-claude:cleanup`. |
 | `/armcknight-claude:cleanup` | Remove the Xcode DerivedData directory belonging to a worktree. |
+| `/armcknight-claude:resolve` | Resolve outstanding git conflicts from a merge, rebase, cherry-pick, revert or stash pop: keep the intent of both sides, build and test, stage, and continue the operation. Asks when a hunk is ambiguous. |
 
 Commands are namespaced by plugin, so `/pr` becomes `/armcknight-claude:pr`. The commands call each other by the namespaced name.
 
