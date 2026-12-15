@@ -22,3 +22,5 @@ jobs:
     with:
       plugin-path: plugins/armcknight-claude
       prerelease: ${{ contains(github.ref_name, '-') }}
+    secrets:
+      SITE_DISPATCH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
