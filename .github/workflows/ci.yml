@@ -10,3 +10,5 @@ jobs:
     uses: armcknight/workflows/.github/workflows/claude-plugin-ci.yml@main
     with:
       plugin-path: plugins/armcknight-claude
+    secrets:
+      SITE_DISPATCH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
